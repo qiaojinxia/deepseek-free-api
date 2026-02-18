@@ -1,0 +1,41 @@
+# DeepSeek Web Chat -> OpenAI API Proxy Configuration
+# Copy this file to config.yaml and fill in your credentials:
+#   cp config.yaml.example config.yaml
+
+server:
+  host: "0.0.0.0"
+  port: 8787
+  api_key: "sk-your-custom-api-key"
+
+deepseek:
+  base_url: "https://chat.deepseek.com"
+
+  # Step 1: Open chat.deepseek.com → Login → F12 → Network tab
+  # Step 2: Send a message, find the "completion" request
+  # Step 3: Copy "Authorization" header value (without "Bearer " prefix)
+  bearer_token: "YOUR_BEARER_TOKEN_HERE"
+
+  # Optional: reuse an existing chat session from the browser
+  # Copy from the URL: chat.deepseek.com/a/chat/s/<SESSION_ID>
+  # Set to null or remove this line to auto-create new sessions
+  session_id: null
+
+  # Step 4: Copy all cookies from the request headers
+  cookies:
+    ds_session_id: "YOUR_DS_SESSION_ID"
+    # Add other cookies as needed, e.g.:
+    # HWWAFSESID: "..."
+    # HWWAFSESTIME: "..."
+
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+  models:
+    deepseek-chat:
+      thinking_enabled: false
+      search_enabled: false
+    deepseek-reasoner:
+      thinking_enabled: true
+      search_enabled: false
+    deepseek-search:
+      thinking_enabled: false
+      search_enabled: true
