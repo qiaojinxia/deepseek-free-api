@@ -260,8 +260,20 @@ Client receives OpenAI-format SSE
 ## Important Notes
 
 - **Credentials expire** — DeepSeek web tokens and cookies expire periodically. When requests start failing, grab fresh ones from your browser.
-- **For personal use only** — this project is for learning and personal use.
 - **Secure your proxy** — set a strong `api_key` in config if exposing to a network.
+
+## Disclaimer
+
+> **This project is provided for educational and personal use only.**
+>
+> - This is an **unofficial** project and is **not affiliated** with DeepSeek in any way.
+> - Using this project may **violate DeepSeek's Terms of Service**. You are solely responsible for any consequences of your use.
+> - The authors and contributors are **not responsible** for any misuse, damage, legal issues, or account bans resulting from the use of this project.
+> - This project does **not** store, collect, or transmit any user data to third parties.
+> - **No warranty** is provided, express or implied. Use at your own risk.
+> - If DeepSeek officially objects to this project, it will be taken down immediately.
+>
+> By using this project, you agree that you understand and accept all risks involved.
 
 ## License
 
